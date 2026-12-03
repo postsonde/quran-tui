@@ -15,6 +15,9 @@
 
 ## 📦 Installation
 
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B) [![PyPI](https://img.shields.io/pypi/v/quran-tui?color=1E40AF&logo=pypi&logoColor=FFD43B)](https://pypi.org/project/quran-tui/) Install globally in an isolated environment using [pipx](https://pypa.io):
+
 ```bash
 pipx install quran-tui
 ```
@@ -57,4 +60,5 @@ quran
 | **[quran-tui](https://github.com/postsonde/quran-tui.git)** | `quran` | Study the Holy Quran with 100+ translations, side-by-side view & bookmarks |
 | **[asma-tui](https://github.com/postsonde/asma-tui.git)** | `asma` | Learn the 99 Names of Allah with flashcards, streak quiz & directory |
 
----<p align="center"><code>Status: Active | postsonde.github.io | License: GNU GPLv3 | Simulated Gemini/Web Hybrid</code></p>
+---
+<p align="center"><code>Status: Active | postsonde.github.io | License: GNU GPLv3 | Simulated Gemini/Web Hybrid</code></p>
