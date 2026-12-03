@@ -5,7 +5,6 @@
 <p align="center">
   <img src="screenshot_kuran.gif" alt="QURAN Terminal Suite Demo" width="85%" />
 </p>
-A terminal user interface (TUI) for reading the Holy Quran, built with [Textual](https://textualize.io) and the **Dracula** theme.
 
 ## ✨ Key Features
 
