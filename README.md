@@ -38,7 +38,7 @@ quran
 
 ## 📄 License
 
-* [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)  **🄯** ![All Lights returned](https://img.shields.io/badge/All%20Lights%20returned-000000) **©** [postsonde](https://postsonde.github.io)
+* [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)  **🄯** ![All Lights Returned](https://img.shields.io/badge/All%20Lights%20Returned-D4AF37) **©** [postsonde](https://postsonde.github.io)·
 ---
 
 ## ☪ Islamic Terminal Suite (Dracula Theme)
@@ -56,5 +56,4 @@ A minimalist suite of Islamic terminal applications built with Python & [Textual
 | **[quran-tui](https://github.com/postsonde/quran-tui.git)** | `quran` | Study the Holy Quran with 100+ translations, side-by-side view & bookmarks |
 | **[asma-tui](https://github.com/postsonde/asma-tui.git)** | `asma` | Learn the 99 Names of Allah with flashcards, streak quiz & directory |
 
----
-`[Status: Active | postsonde.github.io | License: GNU GPLv3 | Simulated Gemini/Web Hybrid]`
+---<p align="center"><code>Status: Active | postsonde.github.io | License: GNU GPLv3 | Simulated Gemini/Web Hybrid</code></p>
